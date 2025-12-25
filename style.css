@@ -1,0 +1,311 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+}
+.sidebar{
+    width: 120px;
+    height: 695px;
+    background-color: #FFC297;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-content: center;
+    align-items: center;
+}
+.sidebar .logo1{
+    height: 50px;
+    display: flex;
+    margin-top: 17px;
+}
+.sidebar .logo2{
+    height: 22px;
+    display: flex;
+    margin-top: 40px;
+}
+.sidebar .logo3{
+    height: 22px;
+    display: flex;
+    margin-top: 38px;
+}
+.sidebar .logo4{
+    height: 22px;
+    display: flex;
+    margin-top: 48px;
+}
+.sidebar .logo5{
+    height: 28px;
+    display: flex;
+    margin-top: 45px;
+}
+.sidebar .logo6{
+    height: 27px;
+    display: flex;
+    margin-top: 43px;
+}
+.sidebar .logo7{
+    height: 48px;
+    display: flex;
+    margin-top: 226px;
+}
+.sidebar2{
+    width: 275px;
+    height: 695px;
+    border-right: 1px solid #858585;
+}
+.sidebar2 .part1{
+    height: 20px;
+    display: flex;
+    margin-top: 20px;
+    margin-left: 15px;
+    gap: 27px;
+    font-family: Roboto;
+    justify-content: flex-start;
+}
+.sidebar2 .hero{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-content: center;
+    align-items: center;
+}
+.sidebar2 .part2{
+    display: flex;
+    height: 22px;
+    margin-top: 68px;
+    margin-right: 27px;
+    font-size: 11px;
+    font-family: Roboto;
+    gap: 30px;
+}
+.sidebar2 .part3{
+    display: flex;
+    margin-top: 37px;
+    margin-right: 23px;
+    height: 27px;
+    font-size: 11px;
+    font-family: Roboto;
+    gap: 30px;
+    color: #858585;
+}
+.sidebar2 .part4{
+    display: flex;
+    margin-top: 40px;
+    margin-right: 53px;
+    height: 28px;
+    font-size: 11px;
+    font-family: Roboto;
+    gap: 30px;
+    color: #858585;
+}
+.sidebar2 .part5{
+    display: flex;
+    margin-top: 43px;
+    margin-right: 28px;
+    height: 28px;
+    font-size: 11px;
+    font-family: Roboto;
+    gap: 30px;
+    color: #858585;
+}
+.sidebar2 .part6{
+    display: flex;
+    margin-top: 46px;
+    margin-right: 89px;
+    height: 28px;
+    font-size: 11px;
+    font-family: Roboto;
+    gap: 30px;
+    color: #858585;
+}
+.section{
+    width: 100%;
+    display: flex;
+}
+.section .edit-profile{
+    font-family: Roboto;
+    font-size: 14px;
+    padding-left: 105px;
+    padding-top: 30px;
+}
+.section .profile{
+    height: 73px;
+    display: flex;
+    border-radius: 50%;
+    margin-top: 33px;
+    margin-left: 570px;
+}
+.section .row{
+    display: flex;
+    position: absolute;
+    top: 107px;
+    left: 420px;
+    gap: 169px;
+    font-family: 'Roboto';
+    font-weight: bold;
+    font-size: 16px;
+}
+.section .row label{
+    display: block; 
+    margin-bottom: 5px; 
+}
+.section .row input{
+    width: 301px;
+    padding: 8px;
+    height: 40px;
+    border: 2px solid #858585;
+    font-size: medium;
+    font-family: 'Roboto';
+}
+.section .field3{
+    display: flex;
+    position: absolute;
+    top: 175px;
+    left: 420px;
+    font-family: 'Roboto';
+    font-weight: bold;
+    font-size: 16px;
+    flex-direction: column;
+    gap: 3px;
+}
+.section .field3 label{
+    display: block; 
+    margin-bottom: 5px; 
+}
+.section .field3 input{
+    width: 766px;
+    padding: 8px;
+    height: 40px;
+    border: 2px solid #858585;
+    font-size: medium;
+    font-family: 'Roboto';
+}
+.section .row2{
+    display: flex;
+    position: absolute;
+    top: 389px;
+    left: 420px;
+    gap: 169px;
+    font-family: 'Roboto';
+    font-weight: bold;
+    font-size: 16px;
+}
+.section .row2 label{
+    display: block; 
+    margin-bottom: 5px; 
+}
+.section .row2 input{
+    width: 300px;
+    padding: 8px;
+    height: 40px;
+    border: 2px solid #858585;
+    font-size: medium;
+    font-family: 'Roboto';
+}
+.section .field5{
+    display: flex;
+    position: absolute;
+    top: 458px;
+    left: 420px;
+    font-family: 'Roboto';
+    font-weight: bold;
+    font-size: 16px;
+    flex-direction: column;
+    gap: 3px;
+}
+.section .field5 label{
+    display: block; 
+    margin-bottom: 5px; 
+}
+.section .field5 input{
+    width: 766px;
+    padding: 8px;
+    height: 40px;
+    border: 2px solid #858585;
+    font-size: medium;
+    font-family: 'Roboto';
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+}
+.section .notif3{
+    width: 20px;
+    height: 24px;
+    position: absolute;
+    top: 32px;
+    right: 113px;
+}
+.section .field5 img {
+    background-color: black;
+    width: 50px;
+    height: 50px;
+}
+.section .field6{
+    width: 121px;
+    height: 44px;
+    top: 605px;
+    left: 424px;
+    position: absolute;
+    border: 2px solid #FF7008;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    font-family: 'Roboto';
+    color: #FF7008;
+    font-size: 21px;
+    border-radius: 5px;
+}
+.section .field7{
+    width: 121px;
+    height: 44px;
+    top: 605px;
+    left: 572px;
+    position: absolute;
+    border: 2px solid #FF7008;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    font-family: 'Roboto';
+    color: #FFFFFF;
+    font-size: 21px;
+    background-color: #FF7008;
+    border-radius: 5px;
+}
+.section .Profile2 img{
+    height: 32px;
+    position: absolute;
+    top: 29px;
+    right: 67px;
+}
+.CON{
+    height: 43px;
+    top: 605px;
+    left: 423px;
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 54px;
+    font-family: 'Roboto';
+}
+ .section .CON .BTN-1{
+    color: #FF7008;
+    border: 2px solid;
+    border-radius: 4px;
+    width: 105px;
+    background-color: #FFFFFF;
+    font-family: 'Roboto';
+    font-size: 17px;
+}
+ .section .CON .BTN-2{
+    color: #FFFFFF;
+    border: 2px solid;
+    border-radius: 4px;
+    width: 105px;
+    background-color: #FF7008;
+    font-family: 'Roboto';
+    font-size: 17px;
+ }
